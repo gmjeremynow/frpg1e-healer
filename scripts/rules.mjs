@@ -45,7 +45,7 @@ export const ABILITIES = [[4, "Senses molds, slimes and the like within 40 feet.
 /** cleric: the system's cleric class (experience by default, as chosen for this table). */
 export function classDef(cleric = null) {
   return {
-    label: "Healer (The Dragon #3)", source: "The Dragon #3", src: "The Dragon #3",
+    label: "Healer", source: "The Dragon #3", src: "The Dragon #3",
     hitDie: 8, firstDice: 1, maxHD: 10, afterHP: 1, matrix: "cleric", save: "cleric",
     fighterCon: false, nonProf: -3, maxLevel: MAX_LEVEL, wisBonusSpells: false,
     spells: [{ list: LIST, progression: "healer" }, { list: "magicuser", progression: "healerMagicuser" }],

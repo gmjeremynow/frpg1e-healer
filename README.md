@@ -1,4 +1,4 @@
-# Healer (The Dragon #3) for 1e FRPG, v0.2.0
+# Healer (The Dragon #3) for 1e FRPG, v0.2.1
 
 An optional class module for the 1e FRPG system for Foundry VTT (system 0.36.0 or later). It adds the healer: a lawful or neutral class, part magic-user and part cleric with a little fighter, built to patch up other characters quickly. It has its own seven-level spell list and gains new powers every four levels. In The Dragon #3 the editor says many of these sub-classes are meant as non-player characters. Turn the module on or off in Manage Modules.
 
